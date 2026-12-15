@@ -63,6 +63,8 @@ const productGrid = document.querySelector("#product-grid");
 const searchInput = document.querySelector("#product-search");
 const productCount = document.querySelector("#product-count");
 const emptyMessage = document.querySelector("#empty-message");
+const bagCount = document.querySelector(".bag-count");
+const shoppingCart = [];
 
 function createProductCard(product) {
   const card = document.createElement("article");
@@ -104,11 +106,24 @@ function createProductCard(product) {
   price.className = "product-price";
   price.textContent = "$" + Number(product.price).toLocaleString("en-US");
 
+  const addButton = document.createElement("button");
+  addButton.className = "add-to-cart";
+  addButton.type = "button";
+  addButton.textContent = "Add to bag +";
+  addButton.addEventListener("click", () => addToCart(product));
+
   imageWrap.append(image, tag);
   details.append(category, name, description);
   info.append(details, price);
+  card.append(addButton);
   card.append(imageWrap, info);
   return card;
+}
+
+function addToCart(product) {
+  shoppingCart.push(product);
+  bagCount.textContent = shoppingCart.length;
+  bagCount.setAttribute("aria-label", shoppingCart.length + " items in bag");
 }
 
 function renderProducts(products) {
