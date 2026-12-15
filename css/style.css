@@ -120,3 +120,30 @@ h1 span, .section-heading h2 span, .about-section h2 span { color: var(--accent)
   color: #11170d;
   transform: translateY(-1px);
 }
+
+/* Shopping bag page */
+.cart-page { min-height: 65vh; max-width: 1000px; margin: 0 auto; padding: 85px 7% 100px; }
+.cart-title { font-size: clamp(42px, 5vw, 62px); }
+.cart-title span { color: var(--accent); }
+.cart-intro { color: var(--muted); font-size: 13px; margin: 14px 0 35px; }
+.cart-items { border-top: 1px solid var(--line); }
+.cart-row { display: grid; grid-template-columns: 105px 1fr auto; align-items: center; gap: 22px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.cart-row > img { width: 105px; height: 90px; object-fit: cover; border-radius: 5px; background: var(--panel); }
+.cart-product-details h2 { font: 600 16px var(--font-display); margin: 0 0 6px; }
+.cart-product-details p { color: var(--muted); font-size: 11px; margin: 0 0 9px; }
+.cart-product-details strong { color: var(--accent); font-size: 13px; }
+.quantity-controls { display: flex; align-items: center; gap: 12px; }
+.quantity-controls button { border: 1px solid var(--line); border-radius: 4px; padding: 7px 11px; background: var(--panel); color: var(--text); cursor: pointer; }
+.quantity-controls .remove-item { margin-left: 8px; color: var(--muted); font-size: 10px; }
+.cart-summary { width: min(100%, 340px); margin: 28px 0 0 auto; padding: 22px; border: 1px solid var(--line); border-radius: 7px; background: var(--panel); }
+.cart-summary > div { display: flex; justify-content: space-between; font-size: 14px; }
+.cart-summary strong { color: var(--accent); }
+.cart-summary p { color: var(--muted); font-size: 10px; }
+.checkout-button { width: 100%; justify-content: center; border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+.empty-cart { padding: 35px 0; color: var(--muted); }
+.back-to-shop { display: inline-block; margin-top: 30px; color: var(--accent); font-size: 12px; }
+@media (max-width: 600px) {
+  .cart-row { grid-template-columns: 75px 1fr; gap: 13px; }
+  .cart-row > img { width: 75px; height: 75px; }
+  .quantity-controls { grid-column: 2; }
+}
