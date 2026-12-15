@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXORA — discover carefully selected technology and electronics.">
+  <title>NEXORA | Tech Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/shop-api.js" defer></script>
+</head>
+<body>
+  <div class="announcement">NEXT-GEN TECH. THOUGHTFULLY SELECTED.</div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="NEXORA home"><span class="brand-mark">N</span>NEXORA<span class="brand-dot">.</span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a class="active" href="#products">Shop</a><a href="#about">About</a></nav>
+    <div class="header-actions"><a class="account-link" href="register.html">Sign in / Register</a><a class="cart-link" href="cart.html" aria-label="Shopping bag">Bag <span class="bag-count">0</span></a></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> THE FUTURE, WITHIN REACH</p>
+        <h1>Technology that<br><span>moves you forward.</span></h1>
+        <p class="hero-description">Explore smart essentials, powerful devices and everyday technology chosen for the way you live.</p>
+        <a class="primary-button" href="#products">Explore products <span aria-hidden="true">↗</span></a>
+        <div class="hero-note"><span class="note-line"></span> CURATED TECH. CLEAR PRICES. ZERO NOISE.</div>
+      </div>
+      <div class="hero-art" aria-label="Featured headphones"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-glow"></div><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85" alt="Premium wireless headphones" onerror="this.style.display='none'"><div class="hero-product-label"><span>FEATURED PICK</span><strong>Sound, redefined.</strong></div><span class="hero-index">01 / 06</span></div>
+    </section>
+    <section class="benefits" aria-label="Store benefits"><div><span class="benefit-icon">✳</span><span>Carefully selected tech</span></div><div><span class="benefit-icon">◇</span><span>Transparent pricing</span></div><div><span class="benefit-icon">↗</span><span>Made for everyday life</span></div></section>
+    <section class="products-section" id="products">
+      <div class="section-heading"><div><p class="eyebrow">THE NEXORA SELECTION</p><h2>Find your next <span>upgrade.</span></h2></div><p class="section-subtitle">Good technology should feel simple.<br>Start with something you love.</p></div>
+      <div class="catalog-toolbar"><div class="catalog-label">ALL PRODUCTS <span id="product-count">06 ITEMS</span></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="Search products..." autocomplete="off" aria-label="Search products"><kbd>⌘ K</kbd></label></div>
+      <div class="product-grid" id="product-grid" aria-live="polite"><p class="loading-message">Loading products...</p></div><p class="empty-message" id="empty-message" hidden>No products found. Try another search.</p>
+    </section>
+    <section class="about-section" id="about"><p class="eyebrow">A SMALLER, SMARTER WAY TO SHOP</p><h2>Less scrolling.<br><span>Better technology.</span></h2><p>NEXORA is a student-built technology shop concept. Our goal is to make discovering useful electronics clear, simple and enjoyable.</p></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">N</span>NEXORA<span class="brand-dot">.</span></a><span>© 2026 NEXORA. Student project.</span><a href="register.html">Create an account ↗</a></footer>
+</body>
+</html>
